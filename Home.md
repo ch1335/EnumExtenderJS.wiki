@@ -10,7 +10,7 @@ belike:
 <img width="526" height="130" alt="image" src="https://github.com/user-attachments/assets/f02f1f3a-6537-46f7-8441-33922a751dee" />
 
 
-The format is <className>-<extenderScriptName>.
+The format is [className]-[extenderScriptName].
 
 Step 2: go to kubejs/enum_extender_scripts and add extender script.
 
